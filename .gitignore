@@ -1,0 +1,9 @@
+# Сборка CMake и Visual Studio
+build/
+out/
+.vs/
+*.user
+*.obj
+*.pdb
+*.ilk
+*.tlog
